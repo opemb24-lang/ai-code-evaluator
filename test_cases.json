@@ -1,0 +1,17 @@
+[
+    {
+        "problem": "Add two numbers",
+        "input": [5, 3],
+        "expected_output": 8
+    },
+    {
+        "problem": "Multiply values",
+        "input": [4, 6],
+        "expected_output": 24
+    },
+    {
+        "problem": "Check string length",
+        "input": ["Artificial Intelligence"],
+        "expected_output": 23
+    }
+]
